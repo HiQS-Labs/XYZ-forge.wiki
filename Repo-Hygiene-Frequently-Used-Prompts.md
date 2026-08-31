@@ -1,0 +1,1 @@
+Library of frequently used prompts when dealing with lots of local git worktrees & full clone folders -> PRs piled up.
